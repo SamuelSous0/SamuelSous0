@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Samuel Sousa - Analista de Dados Júnior e HealthTech">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="55%" stop-color="#0B1325"/>
+      <stop offset="100%" stop-color="#0E1B33"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="80%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111D35"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="barCoral" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="pulseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="48%" stop-color="#FB7185"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="80%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes pulseDash {
+        0% { stroke-dashoffset: 360; }
+        50% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .live-dot { animation: blink 2.4s ease-in-out infinite; }
+      .ecg-path {
+        stroke-dasharray: 360;
+        stroke-dashoffset: 0;
+        animation: pulseDash 4.5s ease-out infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .live-dot, .ecg-path { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="879" height="299" rx="16" fill="url(#bgGrad)" stroke="#1E2D4A" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="298" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="878" height="298" rx="16" fill="url(#glowCyan)"/>
+
+  <!-- Top Accent Line -->
+  <path d="M 16 1 L 864 1" stroke="url(#topAccent)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Console Top Header Bar -->
+  <rect x="1" y="2" width="878" height="38" rx="15" fill="#090F1E" fill-opacity="0.75"/>
+  <line x1="1" y1="40" x2="879" y2="40" stroke="#1B2A44" stroke-width="1"/>
+
+  <!-- Window Controls & Path -->
+  <circle cx="24" cy="21" r="4.5" fill="#FB7185" fill-opacity="0.85"/>
+  <circle cx="38" cy="21" r="4.5" fill="#FBBF24" fill-opacity="0.85"/>
+  <circle cx="52" cy="21" r="4.5" fill="#34D399" fill-opacity="0.85"/>
+  <text x="72" y="25" class="mono" font-size="11.5" fill="#64748B" letter-spacing="0.5">samuel_sousa // analytics_healthtech.panel</text>
+
+  <!-- Live Status Pill -->
+  <rect x="636" y="10" width="224" height="22" rx="11" fill="#0F1D33" stroke="#1E3A5F" stroke-width="1"/>
+  <circle cx="651" cy="21" r="3.8" fill="#34D399" class="live-dot"/>
+  <text x="663" y="25" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="0.3">RECIFE, PE · PORTO DIGITAL</text>
+
+  <!-- LEFT COLUMN: Identity & Value Prop -->
+  <!-- Role Badge -->
+  <rect x="34" y="62" width="268" height="25" rx="6" fill="#0C243E" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="48" cy="74.5" r="3.5" fill="#38BDF8"/>
+  <text x="59" y="78.5" class="mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.6">ANALISTA DE DADOS JR @ TASCOM</text>
+
+  <!-- Main Name -->
+  <text x="34" y="130" class="sans" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Samuel Sousa</text>
+
+  <!-- Headline -->
+  <text x="34" y="160" class="sans" font-size="16" font-weight="600" fill="#CBD5E1">Inteligência de Dados, BI &amp; Transformação Digital na Saúde</text>
+
+  <!-- Sub-description -->
+  <text x="34" y="186" class="sans" font-size="13.5" fill="#94A3B8">Estruturando pipelines em SQL e Python, dashboards executivos e fluxos</text>
+  <text x="34" y="205" class="sans" font-size="13.5" fill="#94A3B8">clínicos que apoiam decisões reais em ambientes hospitalares.</text>
+
+  <!-- Quote Box -->
+  <rect x="34" y="226" width="504" height="44" rx="8" fill="#0D172B" stroke="#1E293B" stroke-width="1"/>
+  <rect x="34" y="226" width="3.5" height="44" rx="1.75" fill="#FB7185"/>
+  <text x="49" y="245" class="sans" font-size="12" font-style="italic" fill="#E2E8F0">"Se os médicos cuidam dos pacientes, eu ajudo a cuidar dos dados</text>
+  <text x="49" y="261" class="sans" font-size="12" font-style="italic" fill="#E2E8F0">que movem a saúde."</text>
+
+  <!-- RIGHT COLUMN: Telemetry & KPI Card -->
+  <rect x="562" y="58" width="288" height="212" rx="12" fill="url(#cardGrad)" stroke="#1E3150" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <text x="580" y="81" class="mono" font-size="10.5" font-weight="700" fill="#64748B" letter-spacing="1">VITAL_DATA_TELEMETRY</text>
+  <text x="782" y="81" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">SQL · PY · BI</text>
+  <line x1="578" y1="90" x2="834" y2="90" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Mini Chart Background Bars (BI visual) -->
+  <rect x="724" y="128" width="12" height="34" rx="2" fill="url(#barCyan)" opacity="0.65"/>
+  <rect x="742" y="118" width="12" height="44" rx="2" fill="url(#barCyan)" opacity="0.75"/>
+  <rect x="760" y="124" width="12" height="38" rx="2" fill="url(#barCoral)" opacity="0.75"/>
+  <rect x="778" y="108" width="12" height="54" rx="2" fill="url(#barCyan)" opacity="0.85"/>
+  <rect x="796" y="100" width="12" height="62" rx="2" fill="url(#barCyan)"/>
+  <rect x="814" y="95" width="12" height="67" rx="2" fill="#34D399" opacity="0.85"/>
+
+  <!-- ECG to Analytics Trend Line -->
+  <line x1="578" y1="162" x2="834" y2="162" stroke="#1E293B" stroke-width="1"/>
+  <path d="M 580 142 L 606 142 L 614 142 L 621 128 L 628 154 L 636 104 L 644 157 L 651 136 L 660 142 L 686 142 L 714 132 L 746 122 L 782 110 L 820 98"
+        fill="none" stroke="url(#pulseLine)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="ecg-path"/>
+  <circle cx="820" cy="98" r="3.5" fill="#34D399"/>
+
+  <!-- 3 Bottom KPI Mini-Boxes -->
+  <!-- KPI 1 -->
+  <rect x="578" y="175" width="80" height="40" rx="6" fill="#091120" stroke="#1B2A44" stroke-width="1"/>
+  <text x="586" y="190" class="mono" font-size="9" fill="#64748B">STACK CORE</text>
+  <text x="586" y="206" class="sans" font-size="11.5" font-weight="700" fill="#E2E8F0">Py · SQL · BI</text>
+
+  <!-- KPI 2 -->
+  <rect x="666" y="175" width="80" height="40" rx="6" fill="#091120" stroke="#1B2A44" stroke-width="1"/>
+  <text x="674" y="190" class="mono" font-size="9" fill="#64748B">HEALTHTECH</text>
+  <text x="674" y="206" class="sans" font-size="11.5" font-weight="700" fill="#7DD3FC">MV · PEP</text>
+
+  <!-- KPI 3 -->
+  <rect x="754" y="175" width="80" height="40" rx="6" fill="#091120" stroke="#1B2A44" stroke-width="1"/>
+  <text x="762" y="190" class="mono" font-size="9" fill="#64748B">DOMÍNIO</text>
+  <text x="762" y="206" class="sans" font-size="11.5" font-weight="700" fill="#FB7185">Health BI</text>
+
+  <!-- Card Footer Strip -->
+  <text x="578" y="236" class="mono" font-size="9.5" fill="#64748B">FORMAÇÃO</text>
+  <text x="578" y="252" class="sans" font-size="11.5" font-weight="600" fill="#CBD5E1">Sistemas p/ Internet · Embarque Digital</text>
+</svg>

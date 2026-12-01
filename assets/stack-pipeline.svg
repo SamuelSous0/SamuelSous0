@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 266" width="880" height="266" role="img" aria-label="Arquitetura de Competências - Dados, BI e HealthTech">
+  <defs>
+    <linearGradient id="bgStack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#0C162B"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Container -->
+  <rect x="0.5" y="0.5" width="879" height="265" rx="14" fill="url(#bgStack)" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Section Header -->
+  <rect x="24" y="20" width="8" height="16" rx="2" fill="#38BDF8"/>
+  <text x="40" y="33" class="mono" font-size="12" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">PIPELINE DE COMPETÊNCIAS // DATA_TO_IMPACT</text>
+  <text x="646" y="33" class="mono" font-size="11" fill="#64748B">RAW DATA ──► BI ──► SAÚDE</text>
+  <line x1="24" y1="48" x2="856" y2="48" stroke="#1B2A44" stroke-width="1"/>
+
+  <!-- COLUMN 1: Engenharia & Consulta -->
+  <rect x="24" y="64" width="264" height="180" rx="10" fill="#0D182E" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="24" y="64" width="264" height="3" rx="1.5" fill="#38BDF8"/>
+  <text x="40" y="88" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="0.8">01 · EXTRAÇÃO &amp; ANÁLISE</text>
+  <text x="40" y="107" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Dados, SQL &amp; Automação</text>
+  <text x="40" y="125" class="sans" font-size="11.5" fill="#94A3B8">Tratamento, limpeza e modelagem</text>
+
+  <!-- Col 1 Pills -->
+  <rect x="40" y="140" width="106" height="26" rx="6" fill="#091224" stroke="#1E3A5F"/>
+  <text x="52" y="157" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">Python · PyData</text>
+
+  <rect x="154" y="140" width="116" height="26" rx="6" fill="#091224" stroke="#1E3A5F"/>
+  <text x="166" y="157" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">SQL Avançado</text>
+
+  <rect x="40" y="174" width="122" height="26" rx="6" fill="#091224" stroke="#1E3A5F"/>
+  <text x="52" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">Oracle Database</text>
+
+  <rect x="170" y="174" width="100" height="26" rx="6" fill="#091224" stroke="#1E3A5F"/>
+  <text x="182" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">ETL &amp; Queries</text>
+
+  <text x="40" y="226" class="mono" font-size="10" fill="#64748B">▸ Data Science · Modelagem Relacional</text>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M 291 154 L 305 154 M 301 150 L 306 154 L 301 158" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- COLUMN 2: BI & Observabilidade -->
+  <rect x="308" y="64" width="264" height="180" rx="10" fill="#0D182E" stroke="#3B2F1E" stroke-width="1"/>
+  <rect x="308" y="64" width="264" height="3" rx="1.5" fill="#FBBF24"/>
+  <text x="324" y="88" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="0.8">02 · BI &amp; OBSERVABILIDADE</text>
+  <text x="324" y="107" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Visualização &amp; Métricas</text>
+  <text x="324" y="125" class="sans" font-size="11.5" fill="#94A3B8">Painéis estratégicos e telemetria</text>
+
+  <!-- Col 2 Pills -->
+  <rect x="324" y="140" width="104" height="26" rx="6" fill="#091224" stroke="#42331B"/>
+  <text x="338" y="157" class="mono" font-size="11" font-weight="600" fill="#FDE68A">Power BI</text>
+
+  <rect x="436" y="140" width="118" height="26" rx="6" fill="#091224" stroke="#42331B"/>
+  <text x="450" y="157" class="mono" font-size="11" font-weight="600" fill="#FDE68A">Grafana</text>
+
+  <rect x="324" y="174" width="120" height="26" rx="6" fill="#091224" stroke="#263449"/>
+  <text x="336" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">KPIs Clínicos</text>
+
+  <rect x="452" y="174" width="102" height="26" rx="6" fill="#091224" stroke="#263449"/>
+  <text x="464" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">Relatórios</text>
+
+  <text x="324" y="226" class="mono" font-size="10" fill="#64748B">▸ Storytelling de Dados · Monitoramento</text>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 575 154 L 589 154 M 585 150 L 590 154 L 585 158" fill="none" stroke="#FB7185" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- COLUMN 3: HealthTech & Produto -->
+  <rect x="592" y="64" width="264" height="180" rx="10" fill="#0D182E" stroke="#3B1D2E" stroke-width="1"/>
+  <rect x="592" y="64" width="264" height="3" rx="1.5" fill="#FB7185"/>
+  <text x="608" y="88" class="mono" font-size="10.5" font-weight="700" fill="#FB7185" letter-spacing="0.8">03 · HEALTHTECH &amp; PRODUTO</text>
+  <text x="608" y="107" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Sistemas Hospitalares &amp; UX</text>
+  <text x="608" y="125" class="sans" font-size="11.5" fill="#94A3B8">Prontuário eletrônico e entrega web</text>
+
+  <!-- Col 3 Pills -->
+  <rect x="608" y="140" width="112" height="26" rx="6" fill="#091224" stroke="#4A1D33"/>
+  <text x="620" y="157" class="mono" font-size="11" font-weight="600" fill="#FDA4AF">Sistema MV</text>
+
+  <rect x="728" y="140" width="112" height="26" rx="6" fill="#091224" stroke="#4A1D33"/>
+  <text x="740" y="157" class="mono" font-size="11" font-weight="600" fill="#FDA4AF">MVSOUL · PEP</text>
+
+  <rect x="608" y="174" width="116" height="26" rx="6" fill="#091224" stroke="#263449"/>
+  <text x="620" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">GlobalHealth</text>
+
+  <rect x="732" y="174" width="108" height="26" rx="6" fill="#091224" stroke="#263449"/>
+  <text x="744" y="191" class="mono" font-size="11" font-weight="600" fill="#E2E8F0">Figma · Git</text>
+
+  <text x="608" y="226" class="mono" font-size="10" fill="#64748B">▸ Fluxos Assistenciais · Deploy Vercel</text>
+</svg>

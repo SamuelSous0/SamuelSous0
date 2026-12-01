@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 28" width="176" height="28" role="img" aria-label="Ver Fluxo UX no Figma">
+  <rect x="0.5" y="0.5" width="175" height="27" rx="6" fill="#0D182E" stroke="#38BDF8" stroke-opacity="0.55"/>
+  <circle cx="16" cy="14" r="4" fill="#38BDF8"/>
+  <text x="27" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">Ver Fluxo no Figma ↗</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-label="Experiência Profissional e Formação Acadêmica">
+  <defs>
+    <linearGradient id="bgExp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#0B1426"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="303" rx="14" fill="url(#bgExp)" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- LEFT PANEL: Experiência Profissional -->
+  <rect x="24" y="20" width="8" height="16" rx="2" fill="#34D399"/>
+  <text x="40" y="33" class="mono" font-size="12" font-weight="700" fill="#E2E8F0" letter-spacing="1">EXPERIÊNCIA PROFISSIONAL</text>
+
+  <!-- Vertical Timeline Line -->
+  <line x1="36" y1="68" x2="36" y2="232" stroke="#1E3A5F" stroke-width="2"/>
+
+  <!-- Role 1: Tascom -->
+  <circle cx="36" cy="70" r="5.5" fill="#080E1C" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="54" y="54" width="458" height="110" rx="10" fill="#0D182E" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="70" y="77" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Analista de Dados Júnior · Tascom</text>
+  <rect x="394" y="62" width="102" height="20" rx="10" fill="#0E2E2B" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="406" y="76" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">2026 · ATUAL</text>
+
+  <text x="70" y="99" class="sans" font-size="12" fill="#CBD5E1">• Extração, limpeza e análise de dados estratégicos com SQL e Python.</text>
+  <text x="70" y="118" class="sans" font-size="12" fill="#CBD5E1">• Construção de dashboards interativos e KPIs em Power BI e Grafana.</text>
+  <text x="70" y="137" class="sans" font-size="12" fill="#CBD5E1">• Criação de documentos clínicos, relatórios e painéis no Sistema MV.</text>
+
+  <!-- Role 2: Hospital Português -->
+  <circle cx="36" cy="194" r="5" fill="#080E1C" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="54" y="176" width="458" height="104" rx="10" fill="#0D182E" stroke="#1E293B" stroke-width="1"/>
+  <text x="70" y="199" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Transformação Digital · Hospital Português</text>
+  <rect x="398" y="184" width="98" height="20" rx="10" fill="#0F213A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="408" y="198" class="mono" font-size="10" font-weight="600" fill="#7DD3FC">JUL/2025 · B2B</text>
+
+  <text x="70" y="221" class="sans" font-size="12" fill="#94A3B8">• Apoio direto à gestão de projetos na modernização de fluxos hospitalares.</text>
+  <text x="70" y="240" class="sans" font-size="12" fill="#94A3B8">• Operação e análise nos sistemas MVSOUL, Prontuário PEP e GlobalHealth</text>
+  <text x="70" y="258" class="sans" font-size="12" fill="#94A3B8">  com foco em eficiência assistencial e confiabilidade de dados.</text>
+
+  <!-- Divider -->
+  <line x1="532" y1="24" x2="532" y2="280" stroke="#1B2A44" stroke-width="1"/>
+
+  <!-- RIGHT PANEL: Formação Acadêmica -->
+  <rect x="552" y="20" width="8" height="16" rx="2" fill="#38BDF8"/>
+  <text x="568" y="33" class="mono" font-size="12" font-weight="700" fill="#E2E8F0" letter-spacing="1">FORMAÇÃO ACADÊMICA</text>
+
+  <!-- Edu 1 -->
+  <rect x="552" y="54" width="304" height="72" rx="9" fill="#0D182E" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="566" y="75" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Sistemas para Internet</text>
+  <text x="566" y="94" class="sans" font-size="11.5" fill="#7DD3FC">Porto Digital · Embarque Digital</text>
+  <text x="566" y="112" class="mono" font-size="10.5" fill="#64748B">Graduação Tecnológica · Previsão 2027.1</text>
+
+  <!-- Edu 2 -->
+  <rect x="552" y="136" width="304" height="66" rx="9" fill="#0D182E" stroke="#1E293B" stroke-width="1"/>
+  <text x="566" y="157" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">Ciência da Computação</text>
+  <text x="566" y="175" class="sans" font-size="11.5" fill="#94A3B8">UniAmérica Descomplica</text>
+  <text x="566" y="191" class="mono" font-size="10.5" fill="#64748B">4 períodos concluídos · Base de Algoritmos</text>
+
+  <!-- Edu 3 -->
+  <rect x="552" y="212" width="304" height="68" rx="9" fill="#0D182E" stroke="#1E293B" stroke-width="1"/>
+  <text x="566" y="233" class="sans" font-size="13" font-weight="700" fill="#E2E8F0">Ensino Médio Técnico em TI</text>
+  <text x="566" y="251" class="sans" font-size="11.5" fill="#94A3B8">SENAC · Concluído em 2022</text>
+  <text x="566" y="268" class="mono" font-size="10.5" fill="#64748B">Redes, Hardware &amp; Inglês Intermediário</text>
+</svg>

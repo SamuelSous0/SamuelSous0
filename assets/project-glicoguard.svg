@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 192" width="430" height="192" role="img" aria-label="GlicoGuard - Monitoramento Glicêmico">
+  <defs>
+    <linearGradient id="bgGlico" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1224"/>
+      <stop offset="100%" stop-color="#13182E"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="429" height="191" rx="12" fill="url(#bgGlico)" stroke="#3B1D2E" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="429" height="3" rx="1.5" fill="#FB7185"/>
+
+  <!-- Top Tag -->
+  <rect x="20" y="18" width="224" height="22" rx="6" fill="#2A1221" stroke="#FB7185" stroke-opacity="0.4"/>
+  <text x="30" y="33" class="mono" font-size="10" font-weight="700" fill="#FDA4AF">RESIDÊNCIA BEYOND · 2025.2</text>
+
+  <rect x="332" y="18" width="78" height="22" rx="6" fill="#0E2E2B" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="344" y="33" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">DEPLOYED</text>
+
+  <!-- Title -->
+  <text x="20" y="68" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">GlicoGuard</text>
+  <text x="136" y="68" class="mono" font-size="11.5" fill="#FB7185">// HealthTech · Diabetes Care</text>
+
+  <!-- Description -->
+  <text x="20" y="95" class="sans" font-size="12.5" fill="#CBD5E1">Aplicação web focada em simplificar o acompanhamento</text>
+  <text x="20" y="114" class="sans" font-size="12.5" fill="#CBD5E1">diário de glicemia para pessoas com diabetes, cobrindo</text>
+  <text x="20" y="133" class="sans" font-size="12.5" fill="#CBD5E1">da descoberta do problema ao protótipo funcional publicado.</text>
+
+  <!-- Bottom Tech Tags -->
+  <rect x="20" y="152" width="92" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="31" y="167" class="mono" font-size="10" fill="#94A3B8">UX/UI Figma</text>
+
+  <rect x="120" y="152" width="96" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="131" y="167" class="mono" font-size="10" fill="#94A3B8">Web · Vercel</text>
+
+  <rect x="224" y="152" width="122" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="235" y="167" class="mono" font-size="10" fill="#94A3B8">Saúde Preventiva</text>
+</svg>

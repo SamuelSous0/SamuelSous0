@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 192" width="430" height="192" role="img" aria-label="Calma.ai - Saúde Mental e Acolhimento Digital">
+  <defs>
+    <linearGradient id="bgCalma" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1224"/>
+      <stop offset="100%" stop-color="#0E1E33"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="429" height="191" rx="12" fill="url(#bgCalma)" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="429" height="3" rx="1.5" fill="#38BDF8"/>
+
+  <!-- Top Tag -->
+  <rect x="20" y="18" width="252" height="22" rx="6" fill="#0C243E" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="30" y="33" class="mono" font-size="10" font-weight="700" fill="#7DD3FC">RESIDÊNCIA PORTO DIGITAL · 2025.1</text>
+
+  <rect x="330" y="18" width="80" height="22" rx="6" fill="#17253B" stroke="#64748B" stroke-opacity="0.4"/>
+  <text x="342" y="33" class="mono" font-size="10" font-weight="700" fill="#CBD5E1">UX FLOW</text>
+
+  <!-- Title -->
+  <text x="20" y="68" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Calma.ai</text>
+  <text x="116" y="68" class="mono" font-size="11.5" fill="#38BDF8">// Mental Health · Design Centrado</text>
+
+  <!-- Description -->
+  <text x="20" y="95" class="sans" font-size="12.5" fill="#CBD5E1">Solução digital acolhedora concebida em equipe para</text>
+  <text x="20" y="114" class="sans" font-size="12.5" fill="#CBD5E1">apoiar pessoas que enfrentam transtornos mentais, unindo</text>
+  <text x="20" y="133" class="sans" font-size="12.5" fill="#CBD5E1">empatia clínica, acessibilidade e arquitetura de fluxos UX.</text>
+
+  <!-- Bottom Tech Tags -->
+  <rect x="20" y="152" width="114" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="31" y="167" class="mono" font-size="10" fill="#94A3B8">Product Design</text>
+
+  <rect x="142" y="152" width="112" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="153" y="167" class="mono" font-size="10" fill="#94A3B8">Prototipação</text>
+
+  <rect x="262" y="152" width="108" height="23" rx="5" fill="#091120" stroke="#1E293B"/>
+  <text x="273" y="167" class="mono" font-size="10" fill="#94A3B8">Saúde Mental</text>
+</svg>
